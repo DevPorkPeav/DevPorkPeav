@@ -1,20 +1,21 @@
 <p align="center">
-  <img src="assets/professional-banner.svg" alt="DevPorkPeav | Software development, AI and automation" width="100%" />
+  <img src="assets/identity-banner.svg" alt="DevPorkPeav — Build smarter. Create beyond limits." width="100%" />
 </p>
 
-## About
+## ⚡ Behind the code
 
-I'm **DevPorkPeav**, an independent developer interested in building practical software and exploring AI-assisted workflows. I focus on making tools that are useful, thoughtfully designed, and easier to maintain.
+I turn ideas into tools. I'm exploring the intersection of **AI, software engineering, and creative technology** — building smarter workflows, experimenting with new systems, and transforming concepts into real applications.
 
-## Areas of focus
+> The idea is only the beginning. The build is what matters.
 
-| Area | Focus |
-| --- | --- |
-| AI & automation | Agent integrations, workflow orchestration, and productivity tools |
-| Software development | Desktop and web applications, interfaces, and developer tooling |
-| Creative technology | AI-assisted media, animation, and interactive experiences |
+## ◈ What I build
 
-## Technologies & tools
+<p align="center">
+  <img src="assets/focus-cards.svg" alt="AI and agents — LLM integrations, AI agents, intelligent workflows. Software and tools — desktop apps, web interfaces, developer utilities. Creative automation — AI media, cinematic workflows and interactive experiences." width="100%" />
+</p>
+
+## ⌘ Development toolkit
+
 
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-24292f?style=flat-square&amp;logo=python&amp;logoColor=white" />
@@ -29,4 +30,4 @@ I'm **DevPorkPeav**, an independent developer interested in building practical s
 
 ---
 
-<sub>Build with purpose. Learn continuously. Improve through iteration.</sub>
+<p align="center"><sub>BUILD • BREAK • IMPROVE • REPEAT</sub></p>
