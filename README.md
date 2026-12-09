@@ -11,7 +11,7 @@ I turn ideas into tools. I'm exploring the intersection of **AI, software engine
 ## ◈ What I build
 
 <p align="center">
-  <img src="assets/focus-cards.svg" alt="AI and agents — LLM integrations, AI agents, intelligent workflows. Software and tools — desktop apps, web interfaces, developer utilities. Creative automation — AI media, cinematic workflows and interactive experiences." width="100%" />
+  <img src="assets/focus-cards-six.svg" alt="AI &amp; Agents — Intelligent agents, LLMs and AI assistants. Software Engineering — Desktop apps, launchers and developer tools. AI Infrastructure — Model routing, AI gateways and API systems. System Automation — Windows, scripting, Hyper-V and GPU virtualization. Creative Technology — Cinematic engines, AI media and visual production. Game Development — Game mechanics, Luau and interactive worlds." width="100%" />
 </p>
 
 ## ⌘ Development toolkit
