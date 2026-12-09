@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="276" viewBox="0 0 1200 276" role="img" aria-label="Independent developer and technology explorer. Explore, Build, Evolve.">
+<title>Behind the code — developer identity</title>
+<desc>I'm a curious builder driven by technology, creativity and experimentation. I explore intelligent systems, develop practical tools and transform ambitious ideas into real applications. Curiosity drives the idea. Execution makes it real.</desc>
+<defs>
+<linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16141f"/><stop offset="1" stop-color="#0b0d14"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ff527b"/><stop offset=".5" stop-color="#d093ff"/><stop offset="1" stop-color="#a98bff"/></linearGradient>
+<linearGradient id="trail"><stop stop-color="#ff527b" stop-opacity="0"/><stop offset=".5" stop-color="#d093ff"/><stop offset="1" stop-color="#a98bff" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter>
+</defs>
+<style>@media(prefers-reduced-motion:reduce){.motion{display:none}}</style>
+<rect x="1" y="1" width="1198" height="274" rx="19" fill="url(#surface)" stroke="#514051"/>
+<g class="motion"><rect x="2" y="2" width="1196" height="272" rx="18" fill="none" stroke="url(#edge)" stroke-width="2.2" stroke-linecap="round" pathLength="1000" stroke-dasharray="110 890"><animate attributeName="stroke-dashoffset" from="0" to="-1000" dur="10s" repeatCount="indefinite"/></rect></g>
+<g font-family="Arial, Helvetica, sans-serif">
+<circle cx="29" cy="35" r="4.5" fill="#ff527b"/>
+<circle class="motion" cx="29" cy="35" r="7" fill="#ff527b" opacity=".3" filter="url(#glow)"><animate attributeName="opacity" values=".15;.9;.15" dur="3s" repeatCount="indefinite"/></circle>
+<text x="45" y="41" fill="#bca4ff" font-family="monospace" font-size="18" letter-spacing="2">INDEPENDENT DEVELOPER / TECHNOLOGY EXPLORER</text>
+<text x="28" y="86" font-size="24" fill="#f2edf7">I'm a curious builder driven by technology, creativity and experimentation.</text>
+<text x="28" y="119" font-size="24" fill="#f2edf7">I explore intelligent systems, develop practical tools and transform ambitious ideas</text>
+<text x="28" y="151" font-size="24" fill="#f2edf7">into real applications.</text>
+<path d="M28 173H1172" stroke="#3c3044" stroke-width="1"/>
+<g font-size="21" font-weight="bold" font-family="Arial, Helvetica, sans-serif">
+<g transform="translate(32 201)"><rect x="0" y="-15" width="32" height="30" rx="7" fill="#ff527b" fill-opacity=".12"/><text x="16" y="6" font-size="15" font-family="monospace" text-anchor="middle" fill="#ff527b">01</text><text x="45" y="7" fill="#ff527b">Explore</text><rect class="motion" x="0" y="-15" width="32" height="30" rx="7" fill="none" stroke="#ff527b" opacity=".1"><animate attributeName="opacity" values=".12;.95;.12;.12" keyTimes="0;.22;.42;1" dur="6s" begin="-0s" repeatCount="indefinite"/></rect></g><g transform="translate(433 201)"><rect x="0" y="-15" width="32" height="30" rx="7" fill="#a98bff" fill-opacity=".12"/><text x="16" y="6" font-size="15" font-family="monospace" text-anchor="middle" fill="#a98bff">02</text><text x="45" y="7" fill="#a98bff">Build</text><rect class="motion" x="0" y="-15" width="32" height="30" rx="7" fill="none" stroke="#a98bff" opacity=".1"><animate attributeName="opacity" values=".12;.95;.12;.12" keyTimes="0;.22;.42;1" dur="6s" begin="-2s" repeatCount="indefinite"/></rect></g><g transform="translate(834 201)"><rect x="0" y="-15" width="32" height="30" rx="7" fill="#ff527b" fill-opacity=".12"/><text x="16" y="6" font-size="15" font-family="monospace" text-anchor="middle" fill="#ff527b">03</text><text x="45" y="7" fill="#ff527b">Evolve</text><rect class="motion" x="0" y="-15" width="32" height="30" rx="7" fill="none" stroke="#ff527b" opacity=".1"><animate attributeName="opacity" values=".12;.95;.12;.12" keyTimes="0;.22;.42;1" dur="6s" begin="-4s" repeatCount="indefinite"/></rect></g>
+<g stroke="#5d476e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M195 201H405m-8-6 8 6-8 6M590 201H806m-8-6 8 6-8 6"/></g>
+<g class="motion" fill="url(#trail)"><rect x="195" y="200" width="42" height="2" rx="1"><animate attributeName="x" values="195;362;195" keyTimes="0;.8;1" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0;0" dur="3s" repeatCount="indefinite"/></rect><rect x="590" y="200" width="42" height="2" rx="1"><animate attributeName="x" values="590;763;590" keyTimes="0;.8;1" dur="3s" begin="-1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0;0" dur="3s" begin="-1.5s" repeatCount="indefinite"/></rect></g>
+</g>
+<text x="28" y="250" fill="#bdb4ca" font-size="19" font-style="italic">Curiosity drives the idea. Execution makes it real.</text>
+</g></svg>
