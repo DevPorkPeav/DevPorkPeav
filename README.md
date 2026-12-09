@@ -4,9 +4,9 @@
 
 ## ⚡ Behind the code
 
-I turn ideas into tools. I'm exploring the intersection of **AI, software engineering, and creative technology** — building smarter workflows, experimenting with new systems, and transforming concepts into real applications.
-
-> The idea is only the beginning. The build is what matters.
+<p align="center">
+  <img src="assets/developer-identity.svg" alt="Independent developer / technology explorer. I'm a curious builder driven by technology, creativity and experimentation. I explore intelligent systems, develop practical tools and transform ambitious ideas into real applications. Explore, Build, Evolve. Curiosity drives the idea. Execution makes it real." width="100%" />
+</p>
 
 ## ◈ What I build
 
