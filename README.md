@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="DevPorkPeav | Software development, AI and automation" width="100%" />
+  <img src="assets/professional-banner.svg" alt="DevPorkPeav | Software development, AI and automation" width="100%" />
 </p>
 
 ## About
